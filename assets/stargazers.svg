@@ -73,37 +73,41 @@
                                 </g>
                             </g>
                             <g transform="translate(10,10)" fill="none" font-size="10" font-family="sans-serif" text-anchor="start">
-                                <g class="tick" opacity="1" transform="translate(0,22.695121951219523)">
+                                <g class="tick" opacity="1" transform="translate(0,16.59756097560976)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,410</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,53.1829268292683)">
+                                <g class="tick" opacity="1" transform="translate(0,47.085365853658544)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,405</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,83.67073170731709)">
+                                <g class="tick" opacity="1" transform="translate(0,77.57317073170732)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,400</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,114.15853658536587)">
+                                <g class="tick" opacity="1" transform="translate(0,108.0609756097561)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,395</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,144.64634146341464)">
+                                <g class="tick" opacity="1" transform="translate(0,138.5487804878049)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,390</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,175.13414634146338)">
+                                <g class="tick" opacity="1" transform="translate(0,169.03658536585365)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,385</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,205.6219512195122)">
+                                <g class="tick" opacity="1" transform="translate(0,199.52439024390245)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,380</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,236.109756097561)">
+                                <g class="tick" opacity="1" transform="translate(0,230.0121951219512)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,375</text>
+                                </g>
+                                <g class="tick" opacity="1" transform="translate(0,260.5)">
+                                    <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
+                                    <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,370</text>
                                 </g>
                             </g>
                             <path transform="translate(10,10)" d="M10,260L44.615,247.805L79.231,229.512L113.846,192.927L148.462,186.829L183.077,186.829L217.692,168.537L252.308,138.049L286.923,119.756L321.538,95.366L356.154,77.073L390.769,34.39L425.385,22.195L460,10" fill="transparent" stroke="#87ceeb" stroke-width="2"/>
@@ -130,7 +134,7 @@
                                 <text transform="translate(10,6)" x="113.84615384615385" y="192.9268292682927" fill="rgba(127, 127, 127, .8)">2.38k</text>
                                 <text transform="translate(10,6)" x="148.46153846153848" y="186.82926829268294" fill="rgba(127, 127, 127, .8)">2.38k</text>
                                 <text transform="translate(10,6)" x="183.0769230769231" y="186.82926829268294" fill="rgba(127, 127, 127, .8)">2.38k</text>
-                                <text transform="translate(10,6)" x="217.6923076923077" y="168.53658536585365" fill="rgba(127, 127, 127, .8)">2.39k</text>
+                                <text transform="translate(10,6)" x="217.6923076923077" y="168.53658536585365" fill="rgba(127, 127, 127, .8)">2.38k</text>
                                 <text transform="translate(10,6)" x="252.3076923076923" y="138.0487804878049" fill="rgba(127, 127, 127, .8)">2.39k</text>
                                 <text transform="translate(10,6)" x="286.92307692307696" y="119.75609756097559" fill="rgba(127, 127, 127, .8)">2.39k</text>
                                 <text transform="translate(10,6)" x="321.53846153846155" y="95.36585365853657" fill="rgba(127, 127, 127, .8)">2.40k</text>
