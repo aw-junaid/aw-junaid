@@ -73,31 +73,31 @@
                                 </g>
                             </g>
                             <g transform="translate(10,10)" fill="none" font-size="10" font-family="sans-serif" text-anchor="start">
-                                <g class="tick" opacity="1" transform="translate(0,24.013513513513516)">
+                                <g class="tick" opacity="1" transform="translate(0,36.141025641025635)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,420</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,57.79729729729729)">
+                                <g class="tick" opacity="1" transform="translate(0,68.19230769230768)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,415</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,91.58108108108108)">
+                                <g class="tick" opacity="1" transform="translate(0,100.24358974358972)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,410</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,125.36486486486486)">
+                                <g class="tick" opacity="1" transform="translate(0,132.29487179487182)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,405</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,159.14864864864865)">
+                                <g class="tick" opacity="1" transform="translate(0,164.34615384615384)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,400</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,192.93243243243242)">
+                                <g class="tick" opacity="1" transform="translate(0,196.3974358974359)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,395</text>
                                 </g>
-                                <g class="tick" opacity="1" transform="translate(0,226.71621621621622)">
+                                <g class="tick" opacity="1" transform="translate(0,228.44871794871793)">
                                     <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,390</text>
                                 </g>
@@ -106,37 +106,37 @@
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">2,385</text>
                                 </g>
                             </g>
-                            <path transform="translate(10,10)" d="M10,260L44.615,226.216L79.231,205.946L113.846,178.919L148.462,158.649L183.077,111.351L217.692,97.838L252.308,84.324L286.923,57.297L321.538,37.027L356.154,23.514L390.769,10L425.385,10L460,10" fill="transparent" stroke="#87ceeb" stroke-width="2"/>
-                            <path transform="translate(10,10)" d="M10,260L44.615,260L79.231,260L113.846,260L148.462,260L183.077,260L217.692,260L252.308,260L286.923,260L321.538,260L356.154,260L390.769,260L425.385,260L460,260L460,10L425.385,10L390.769,10L356.154,23.514L321.538,37.027L286.923,57.297L252.308,84.324L217.692,97.838L183.077,111.351L148.462,158.649L113.846,178.919L79.231,205.946L44.615,226.216L10,260Z" fill="rgba(88, 166, 255, .1)"/>
+                            <path transform="translate(10,10)" d="M10,260L44.615,227.949L79.231,208.718L113.846,183.077L148.462,163.846L183.077,118.974L217.692,106.154L252.308,93.333L286.923,67.692L321.538,48.462L356.154,35.641L390.769,22.821L425.385,22.821L460,10" fill="transparent" stroke="#87ceeb" stroke-width="2"/>
+                            <path transform="translate(10,10)" d="M10,260L44.615,260L79.231,260L113.846,260L148.462,260L183.077,260L217.692,260L252.308,260L286.923,260L321.538,260L356.154,260L390.769,260L425.385,260L460,260L460,10L425.385,22.821L390.769,22.821L356.154,35.641L321.538,48.462L286.923,67.692L252.308,93.333L217.692,106.154L183.077,118.974L148.462,163.846L113.846,183.077L79.231,208.718L44.615,227.949L10,260Z" fill="rgba(88, 166, 255, .1)"/>
                             <g>
                                 <circle transform="translate(10,10)" cx="10" cy="260" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="44.61538461538462" cy="226.21621621621622" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="79.23076923076924" cy="205.94594594594594" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="113.84615384615385" cy="178.91891891891893" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="148.46153846153848" cy="158.64864864864865" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="183.0769230769231" cy="111.35135135135135" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="217.6923076923077" cy="97.83783783783782" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="252.3076923076923" cy="84.32432432432432" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="286.92307692307696" cy="57.29729729729729" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="321.53846153846155" cy="37.02702702702703" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="356.1538461538462" cy="23.513513513513516" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="390.7692307692308" cy="10" r="2" fill="#106cbc"/>
-                                <circle transform="translate(10,10)" cx="425.3846153846154" cy="10" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="44.61538461538462" cy="227.94871794871793" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="79.23076923076924" cy="208.71794871794873" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="113.84615384615385" cy="183.07692307692307" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="148.46153846153848" cy="163.84615384615384" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="183.0769230769231" cy="118.97435897435896" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="217.6923076923077" cy="106.15384615384615" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="252.3076923076923" cy="93.33333333333334" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="286.92307692307696" cy="67.69230769230768" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="321.53846153846155" cy="48.46153846153846" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="356.1538461538462" cy="35.641025641025635" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="390.7692307692308" cy="22.820512820512832" r="2" fill="#106cbc"/>
+                                <circle transform="translate(10,10)" cx="425.3846153846154" cy="22.820512820512832" r="2" fill="#106cbc"/>
                             </g>
                             <g fill="currentColor" text-anchor="middle" font-family="sans-serif" font-size="10" stroke="rgba(88, 166, 255, .05)" stroke-linejoin="round" stroke-width="4" paint-order="stroke fill">
                                 <text transform="translate(10,6)" x="10" y="260" fill="rgba(127, 127, 127, .8)">2.38k</text>
-                                <text transform="translate(10,6)" x="44.61538461538462" y="226.21621621621622" fill="rgba(127, 127, 127, .8)">2.39k</text>
-                                <text transform="translate(10,6)" x="79.23076923076924" y="205.94594594594594" fill="rgba(127, 127, 127, .8)">2.39k</text>
-                                <text transform="translate(10,6)" x="113.84615384615385" y="178.91891891891893" fill="rgba(127, 127, 127, .8)">2.40k</text>
-                                <text transform="translate(10,6)" x="148.46153846153848" y="158.64864864864865" fill="rgba(127, 127, 127, .8)">2.40k</text>
-                                <text transform="translate(10,6)" x="183.0769230769231" y="111.35135135135135" fill="rgba(127, 127, 127, .8)">2.41k</text>
-                                <text transform="translate(10,6)" x="217.6923076923077" y="97.83783783783782" fill="rgba(127, 127, 127, .8)">2.41k</text>
-                                <text transform="translate(10,6)" x="252.3076923076923" y="84.32432432432432" fill="rgba(127, 127, 127, .8)">2.41k</text>
-                                <text transform="translate(10,6)" x="286.92307692307696" y="57.29729729729729" fill="rgba(127, 127, 127, .8)">2.42k</text>
-                                <text transform="translate(10,6)" x="321.53846153846155" y="37.02702702702703" fill="rgba(127, 127, 127, .8)">2.42k</text>
-                                <text transform="translate(10,6)" x="356.1538461538462" y="23.513513513513516" fill="rgba(127, 127, 127, .8)">2.42k</text>
-                                <text transform="translate(10,6)" x="390.7692307692308" y="10" fill="rgba(127, 127, 127, .8)">2.42k</text>
-                                <text transform="translate(10,6)" x="425.3846153846154" y="10" fill="rgba(127, 127, 127, .8)">2.42k</text>
+                                <text transform="translate(10,6)" x="44.61538461538462" y="227.94871794871793" fill="rgba(127, 127, 127, .8)">2.39k</text>
+                                <text transform="translate(10,6)" x="79.23076923076924" y="208.71794871794873" fill="rgba(127, 127, 127, .8)">2.39k</text>
+                                <text transform="translate(10,6)" x="113.84615384615385" y="183.07692307692307" fill="rgba(127, 127, 127, .8)">2.40k</text>
+                                <text transform="translate(10,6)" x="148.46153846153848" y="163.84615384615384" fill="rgba(127, 127, 127, .8)">2.40k</text>
+                                <text transform="translate(10,6)" x="183.0769230769231" y="118.97435897435896" fill="rgba(127, 127, 127, .8)">2.41k</text>
+                                <text transform="translate(10,6)" x="217.6923076923077" y="106.15384615384615" fill="rgba(127, 127, 127, .8)">2.41k</text>
+                                <text transform="translate(10,6)" x="252.3076923076923" y="93.33333333333334" fill="rgba(127, 127, 127, .8)">2.41k</text>
+                                <text transform="translate(10,6)" x="286.92307692307696" y="67.69230769230768" fill="rgba(127, 127, 127, .8)">2.42k</text>
+                                <text transform="translate(10,6)" x="321.53846153846155" y="48.46153846153846" fill="rgba(127, 127, 127, .8)">2.42k</text>
+                                <text transform="translate(10,6)" x="356.1538461538462" y="35.641025641025635" fill="rgba(127, 127, 127, .8)">2.42k</text>
+                                <text transform="translate(10,6)" x="390.7692307692308" y="22.820512820512832" fill="rgba(127, 127, 127, .8)">2.42k</text>
+                                <text transform="translate(10,6)" x="425.3846153846154" y="22.820512820512832" fill="rgba(127, 127, 127, .8)">2.42k</text>
                             </g>
                         </svg>
                     </section>
@@ -232,8 +232,8 @@
                                     <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">0</text>
                                 </g>
                             </g>
-                            <path transform="translate(10,10)" d="M10,152.857L44.615,81.429L79.231,152.857L113.846,117.143L148.462,152.857L183.077,10L217.692,188.571L252.308,188.571L286.923,117.143L321.538,152.857L356.154,188.571L390.769,188.571L425.385,260L460,260" fill="transparent" stroke="#87ceeb" stroke-width="2"/>
-                            <path transform="translate(10,10)" d="M10,260L44.615,260L79.231,260L113.846,260L148.462,260L183.077,260L217.692,260L252.308,260L286.923,260L321.538,260L356.154,260L390.769,260L425.385,260L460,260L460,260L425.385,260L390.769,188.571L356.154,188.571L321.538,152.857L286.923,117.143L252.308,188.571L217.692,188.571L183.077,10L148.462,152.857L113.846,117.143L79.231,152.857L44.615,81.429L10,152.857Z" fill="rgba(88, 166, 255, .1)"/>
+                            <path transform="translate(10,10)" d="M10,152.857L44.615,81.429L79.231,152.857L113.846,117.143L148.462,152.857L183.077,10L217.692,188.571L252.308,188.571L286.923,117.143L321.538,152.857L356.154,188.571L390.769,188.571L425.385,260L460,188.571" fill="transparent" stroke="#87ceeb" stroke-width="2"/>
+                            <path transform="translate(10,10)" d="M10,260L44.615,260L79.231,260L113.846,260L148.462,260L183.077,260L217.692,260L252.308,260L286.923,260L321.538,260L356.154,260L390.769,260L425.385,260L460,260L460,188.571L425.385,260L390.769,188.571L356.154,188.571L321.538,152.857L286.923,117.143L252.308,188.571L217.692,188.571L183.077,10L148.462,152.857L113.846,117.143L79.231,152.857L44.615,81.429L10,152.857Z" fill="rgba(88, 166, 255, .1)"/>
                             <g>
                                 <circle transform="translate(10,10)" cx="10" cy="152.85714285714283" r="2" fill="#106cbc"/>
                                 <circle transform="translate(10,10)" cx="44.61538461538462" cy="81.42857142857142" r="2" fill="#106cbc"/>
